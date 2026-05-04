@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Google Assistant App Actions — raccourcis vocaux
+  Ces intents sont traités dans MainActivity.handleIntent()
+  Documentation : https://developers.google.com/assistant/app/overview
+-->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Allumer les lumières -->
+    <shortcut
+        android:shortcutId="lights_on"
+        android:enabled="true"
+        android:icon="@drawable/ic_light_on"
+        android:shortcutShortLabel="@string/shortcut_lights_on">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="smarthome://action/lights_on"
+            android:targetPackage="com.example.smarthome"
+            android:targetClass="com.example.smarthome.MainActivity" />
+        <capability-binding android:key="actions.intent.OPEN_APP_FEATURE">
+            <parameter-binding android:key="feature" android:value="lights" />
+        </capability-binding>
+    </shortcut>
+
+    <!-- Éteindre les lumières -->
+    <shortcut
+        android:shortcutId="lights_off"
+        android:enabled="true"
+        android:icon="@drawable/ic_light_off"
+        android:shortcutShortLabel="@string/shortcut_lights_off">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="smarthome://action/lights_off"
+            android:targetPackage="com.example.smarthome"
+            android:targetClass="com.example.smarthome.MainActivity" />
+    </shortcut>
+
+    <!-- Mode absence -->
+    <shortcut
+        android:shortcutId="absence_on"
+        android:enabled="true"
+        android:icon="@drawable/ic_absence"
+        android:shortcutShortLabel="@string/shortcut_absence_on">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="smarthome://action/absence_on"
+            android:targetPackage="com.example.smarthome"
+            android:targetClass="com.example.smarthome.MainActivity" />
+    </shortcut>
+
+    <!-- Arrosage -->
+    <shortcut
+        android:shortcutId="irrigation_start"
+        android:enabled="true"
+        android:icon="@drawable/ic_irrigation"
+        android:shortcutShortLabel="@string/shortcut_irrigation">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="smarthome://action/irrigation_start"
+            android:targetPackage="com.example.smarthome"
+            android:targetClass="com.example.smarthome.MainActivity" />
+    </shortcut>
+
+    <!-- Ouvrir la porte -->
+    <shortcut
+        android:shortcutId="door_open"
+        android:enabled="true"
+        android:icon="@drawable/ic_door"
+        android:shortcutShortLabel="@string/shortcut_door_open">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="smarthome://action/door_open"
+            android:targetPackage="com.example.smarthome"
+            android:targetClass="com.example.smarthome.MainActivity" />
+    </shortcut>
+
+    <!-- Ventilateur ON -->
+    <shortcut
+        android:shortcutId="fan_on"
+        android:enabled="true"
+        android:icon="@drawable/ic_fan"
+        android:shortcutShortLabel="@string/shortcut_fan_on">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:data="smarthome://action/fan_on"
+            android:targetPackage="com.example.smarthome"
+            android:targetClass="com.example.smarthome.MainActivity" />
+    </shortcut>
+
+</shortcuts>

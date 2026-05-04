@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.smarthome.UI.dashboard.DashboardFragment"
+        android:label="Tableau de bord" />
+
+    <fragment
+        android:id="@+id/lightingFragment"
+        android:name="com.example.smarthome.UI.lighting.LightingFragment"
+        android:label="Éclairage" />
+
+    <fragment
+        android:id="@+id/climateFragment"
+        android:name="com.example.smarthome.UI.climate.ClimateFragment"
+        android:label="Climatique" />
+
+    <fragment
+        android:id="@+id/securityFragment"
+        android:name="com.example.smarthome.UI.security.SecurityFragment"
+        android:label="Sécurité" />
+
+    <fragment
+        android:id="@+id/garageFragment"
+        android:name="com.example.smarthome.UI.garage.GarageFragment"
+        android:label="Garage" />
+
+    <fragment
+        android:id="@+id/absenceFragment"
+        android:name="com.example.smarthome.UI.absence.AbsenceFragment"
+        android:label="Mode Absence" />
+
+    <fragment
+        android:id="@+id/irrigationFragment"
+        android:name="com.example.smarthome.UI.irrigation.IrrigationFragment"
+        android:label="Arrosage" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.smarthome.UI.settings.SettingsFragment"
+        android:label="Paramètres" />
+
+</navigation>

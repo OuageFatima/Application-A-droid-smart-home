@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Card statut arrosage -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="16dp"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="6dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:padding="32dp">
+
+                <!-- Icône arrosage -->
+                <ImageView
+                    android:id="@+id/iv_irrigation_icon"
+                    android:layout_width="96dp"
+                    android:layout_height="96dp"
+                    android:src="@drawable/ic_irrigation"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Statut -->
+                <TextView
+                    android:id="@+id/tv_irrigation_status"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Arrosage arrêté"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/success_green"
+                    android:layout_marginBottom="8dp" />
+
+                <!-- Chronomètre -->
+                <TextView
+                    android:id="@+id/tv_irrigation_timer"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Durée : 00:00"
+                    android:textSize="24sp"
+                    android:fontFamily="monospace"
+                    android:textColor="@color/info_blue"
+                    android:layout_marginBottom="16dp" />
+
+                <!-- Barre de progression animée -->
+                <ProgressBar
+                    android:id="@+id/progress_irrigation"
+                    style="@style/Widget.AppCompat.ProgressBar.Horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="8dp"
+                    android:indeterminate="true"
+                    android:visibility="invisible"
+                    android:layout_marginBottom="24dp" />
+
+                <!-- Boutons -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_start_irrigation"
+                        android:layout_width="0dp"
+                        android:layout_height="56dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:text="💧 Arroser"
+                        android:textSize="16sp"
+                        app:backgroundTint="@color/info_blue" />
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btn_stop_irrigation"
+                        android:layout_width="0dp"
+                        android:layout_height="56dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:text="⏹ Arrêter"
+                        android:textSize="16sp"
+                        android:enabled="false"
+                        app:backgroundTint="@color/error_red" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Info commandes vocales -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="2dp"
+            app:cardBackgroundColor="@color/colorPrimaryContainer">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🎙️ Commandes vocales"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="8dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="«Arrose les plantes» → Active l'arrosage\n«Arrête l'arrosage» → Coupe la pompe"
+                    android:textSize="13sp"
+                    android:lineSpacingMultiplier="1.5" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+</ScrollView>

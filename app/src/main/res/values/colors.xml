@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors -->
+    <color name="colorPrimary">#1565C0</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="colorPrimaryContainer">#BBDEFB</color>
+    <color name="colorAccent">#FF6D00</color>
+    <color name="colorSurface">#FFFFFF</color>
+
+
+    <!-- Status colors -->
+    <color name="success_green">#4CAF50</color>
+    <color name="warning_orange">#FF9800</color>
+    <color name="error_red">#F44336</color>
+    <color name="info_blue">#2196F3</color>
+
+    <!-- Gas levels -->
+    <color name="gas_normal">#4CAF50</color>
+    <color name="gas_warning">#FF9800</color>
+    <color name="gas_critical">#F44336</color>
+
+    <!-- Temperature -->
+    <color name="temp_cold">#2196F3</color>
+    <color name="temp_normal">#4CAF50</color>
+    <color name="temp_hot">#F44336</color>
+
+    <!-- Garage states -->
+    <color name="garage_open">#4CAF50</color>
+    <color name="garage_closed">#607D8B</color>
+    <color name="garage_moving">#FF9800</color>
+
+    <color name="absence_active_bg">#FFF3E0</color>
+</resources>

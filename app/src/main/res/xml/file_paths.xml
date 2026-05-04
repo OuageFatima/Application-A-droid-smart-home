@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Stockage interne de l'application -->
+    <files-path
+        name="internal_files"
+        path="." />
+
+    <!-- Cache interne -->
+    <cache-path
+        name="internal_cache"
+        path="." />
+
+    <!-- Stockage externe (cartes SD) -->
+    <external-path
+        name="external_files"
+        path="." />
+
+    <!-- Cache externe -->
+    <external-cache-path
+        name="external_cache"
+        path="." />
+
+    <!-- Fichiers externes de l'app (Android/data/...) -->
+    <external-files-path
+        name="external_app_files"
+        path="." />
+
+</paths>

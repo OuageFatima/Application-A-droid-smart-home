@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/ic_home"
+        android:title="Accueil" />
+
+    <item
+        android:id="@+id/lightingFragment"
+        android:icon="@drawable/ic_light_on"
+        android:title="Lumières" />
+
+    <!-- Espace pour le FAB microphone -->
+    <item
+        android:id="@+id/placeholder"
+        android:icon="@drawable/ic_mic"
+        android:title=""
+        android:enabled="false" />
+
+    <item
+        android:id="@+id/climateFragment"
+        android:icon="@drawable/ic_fan"
+        android:title="Climat" />
+
+    <item
+        android:id="@+id/securityFragment"
+        android:icon="@drawable/ic_security"
+        android:title="Sécurité" />
+
+</menu>
